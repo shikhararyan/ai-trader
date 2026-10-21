@@ -1,0 +1,9 @@
+{
+  "rules": [
+    {"id": "opening-bell", "type": "opening_bell"},
+    {"id": "hdfcbank-plan-stop", "symbol": "HDFCBANK", "type": "stop", "price": 711.4, "note": "plan stop: opening-range midpoint", "date": "2026-10-21"},
+    {"id": "hdfcbank-plan-target", "symbol": "HDFCBANK", "type": "target", "price": 718.8, "note": "plan target: 1R (one times the risk)", "date": "2026-10-21"},
+    {"id": "hdfcbank-flat-by", "symbol": "HDFCBANK", "type": "time", "at": "15:10", "label": "flat by 15:10", "date": "2026-10-21"},
+    {"id": "itc-move-3", "symbol": "ITC", "type": "pct_move", "pct": 3}
+  ]
+}

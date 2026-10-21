@@ -1,0 +1,9 @@
+{
+  "_comment": "Claude Desktop claude_desktop_config.json. Zerodha hosts the Kite MCP server; you log in to Kite in the browser window it opens, so there are NO API keys in this file and none ever go in chat. Easier: in Claude, Customize > Connectors > Add custom connector, URL https://mcp.kite.trade/mcp. Tool names change: read the connector's tool list.",
+  "mcpServers": {
+    "kite": {
+      "command": "npx",
+      "args": ["mcp-remote", "https://mcp.kite.trade/mcp"]
+    }
+  }
+}

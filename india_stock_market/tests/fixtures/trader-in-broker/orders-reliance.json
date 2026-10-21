@@ -1,0 +1,25 @@
+{
+  "created_by": "trader-in-budget",
+  "created_at": "2026-10-19T04:45:00Z",
+  "status": "proposed",
+  "paper": true,
+  "note": "SYNTHETIC fixture (hand-written, illustrative prices, not market data).",
+  "source": "trader-in/plan.json (RELIANCE orb 2026-10-19)",
+  "orders": [
+    {
+      "variety": "regular",
+      "exchange": "NSE",
+      "tradingsymbol": "RELIANCE",
+      "transaction_type": "BUY",
+      "quantity": 10,
+      "order_type": "LIMIT",
+      "price": 1500.0,
+      "product": "MIS",
+      "validity": "DAY",
+      "stop": 1494.0,
+      "target": 1512.0,
+      "why": "opening-range breakout: 10 shares, Rs 60 gross risk at the stop (illustrative)",
+      "plan": {"entry": 1500.0, "stop": 1494.0, "target": 1512.0, "flat_by": "15:10"}
+    }
+  ]
+}

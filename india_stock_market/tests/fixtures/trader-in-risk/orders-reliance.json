@@ -1,0 +1,68 @@
+{
+  "created_by": "trader-in-budget",
+  "created_at": "2026-10-19T04:25:00Z",
+  "status": "proposed",
+  "paper": true,
+  "broker": "zerodha",
+  "currency": "INR",
+  "note": "Proposals only. Nothing is placed until trader-in-risk passes each order and you say yes to it in the chat.",
+  "source": "trader-in/plan.json (RELIANCE orb 2026-10-19)",
+  "orders": [
+    {
+      "exchange": "NSE",
+      "tradingsymbol": "RELIANCE",
+      "transaction_type": "BUY",
+      "quantity": 40,
+      "product": "MIS",
+      "order_type": "MARKET",
+      "validity": "DAY",
+      "variety": "regular",
+      "tag": "traderin",
+      "stop_loss_order_type": "SL-M",
+      "stop_loss_trigger_price": 1215.35,
+      "target_price": 1240.25,
+      "exit_transaction_type": "SELL",
+      "why": "opening-range breakout on RELIANCE: 40 shares, bound by your Rs 500 max loss per trade (40 x 12.45 = Rs 498 gross at the stop, Rs 549.76 with costs)",
+      "plan": {
+        "entry": 1227.8,
+        "stop": 1215.35,
+        "target": 1240.25,
+        "risk_per_share": 12.45,
+        "max_loss": 498.0,
+        "max_loss_incl_costs": 549.76,
+        "reward_risk": 1.0,
+        "net_reward_risk": 0.81,
+        "setup": "orb",
+        "entry_time": "9:50 AM",
+        "flat_by": "15:10",
+        "price_band_pct": null,
+        "mis_leverage": 1.0,
+        "margin_required": 49112.0
+      },
+      "costs": {
+        "currency": "INR",
+        "note": "intraday equity, rates as of 2026, check your broker's contract note",
+        "at_target": {
+          "brokerage": 29.62,
+          "stt": 12.4,
+          "exchange": 2.93,
+          "sebi": 0.1,
+          "gst": 5.88,
+          "stamp": 1.47,
+          "total": 52.4
+        },
+        "at_stop": {
+          "brokerage": 29.32,
+          "stt": 12.15,
+          "exchange": 2.9,
+          "sebi": 0.1,
+          "gst": 5.82,
+          "stamp": 1.47,
+          "total": 51.76
+        },
+        "profit_after_costs_at_target": 445.6,
+        "loss_incl_costs_at_stop": 549.76
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "trader-in-skill",
+  "description": "11 Claude skills for day trading Indian stocks on NSE and BSE: scan charts, track news and exchange announcements, time every entry and exit, and replay every outcome before you risk a rupee.",
+  "version": "1.0.0",
+  "homepage": "https://github.com/shikhararyan/ai-trader",
+  "repository": "https://github.com/shikhararyan/ai-trader",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "claude-skills",
+    "day-trading",
+    "india",
+    "nse",
+    "bse",
+    "nifty",
+    "intraday",
+    "opening-range-breakout",
+    "zerodha"
+  ],
+  "skills": "./"
+}

@@ -1,0 +1,11 @@
+{
+  "source": "ILLUSTRATIVE weights for weights mode, not a recommendation and not anyone's real portfolio: five large NSE names with made-up weights",
+  "as_of": "2026-10-21",
+  "weights": [
+    {"ticker": "RELIANCE", "name": "Reliance Industries", "weight": 30.67},
+    {"ticker": "HDFCBANK", "name": "HDFC Bank", "weight": 23.85},
+    {"ticker": "TCS", "name": "Tata Consultancy Services", "weight": 17.56},
+    {"ticker": "ITC", "name": "ITC", "weight": 15.11},
+    {"ticker": "SBIN", "name": "State Bank of India", "weight": 12.80}
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "as_of": "2026-10-21",
+  "currency": "INR, Rs crore",
+  "companies": [
+    {
+      "symbol": "HDFCBANK",
+      "name": "HDFC Bank Ltd",
+      "basis": "consolidated",
+      "period_end": "2026-09-30",
+      "fiscal": "Q2 FY27",
+      "revenue_ttm_cr": 359956.0,
+      "net_profit_ttm_cr": 83685.0,
+      "eps_ttm": 52.02,
+      "revenue_growth_yoy": 9.4,
+      "revenue_growth_qoq": 5.0,
+      "net_profit_growth_yoy": 5.8,
+      "eps_growth_yoy": 5.3,
+      "operating_margin": null,
+      "net_margin": 22.6,
+      "source": "screener.in (consolidated page, HTML)"
+    },
+    {
+      "symbol": "RELIANCE",
+      "name": "Reliance Industries Ltd",
+      "basis": "consolidated",
+      "period_end": "2026-06-30",
+      "fiscal": "Q1 FY27",
+      "revenue_ttm_cr": 1123055.0,
+      "net_profit_ttm_cr": 88167.0,
+      "eps_ttm": 55.22,
+      "revenue_growth_yoy": 27.0,
+      "revenue_growth_qoq": 5.2,
+      "net_profit_growth_yoy": -24.6,
+      "eps_growth_yoy": -22.4,
+      "operating_margin": 15.4,
+      "net_margin": 7.5,
+      "source": "screener.in (consolidated page, HTML)"
+    },
+    {
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services Ltd",
+      "basis": "consolidated",
+      "period_end": "2026-09-30",
+      "fiscal": "Q2 FY27",
+      "revenue_ttm_cr": 283248.0,
+      "net_profit_ttm_cr": 51858.0,
+      "eps_ttm": 142.64,
+      "revenue_growth_yoy": 11.2,
+      "revenue_growth_qoq": 1.3,
+      "net_profit_growth_yoy": 14.9,
+      "eps_growth_yoy": 15.0,
+      "operating_margin": 25.7,
+      "net_margin": 19.0,
+      "source": "screener.in (consolidated page, HTML)"
+    }
+  ]
+}

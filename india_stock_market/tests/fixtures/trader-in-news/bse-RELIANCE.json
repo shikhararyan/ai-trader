@@ -1,0 +1,23 @@
+{
+  "_comment": "SYNTHETIC. Hand-written to match the field names BSE's announcement page uses (Table, NEWSID, HEADLINE, CATEGORYNAME, SLONGNAME, NEWS_DT, ATTACHMENTNAME). BSE refused automated requests when this pack was written (HTTP 403), so no real BSE answer could be saved. The company and text are illustrative, not a real filing.",
+  "Table": [
+    {
+      "NEWSID": "00000000-0000-0000-0000-000000000001",
+      "SCRIP_CD": 500325,
+      "SLONGNAME": "Reliance Industries Ltd",
+      "CATEGORYNAME": "Board Meeting",
+      "HEADLINE": "Reliance Industries Ltd - 500325 - Board Meeting Intimation for Approval of Financial Results (illustrative)",
+      "NEWS_DT": "2026-10-20T16:45:10.123",
+      "ATTACHMENTNAME": "synthetic-0001.pdf"
+    },
+    {
+      "NEWSID": "00000000-0000-0000-0000-000000000002",
+      "SCRIP_CD": 500325,
+      "SLONGNAME": "Reliance Industries Ltd",
+      "CATEGORYNAME": "Company Update",
+      "HEADLINE": "Reliance Industries Ltd - 500325 - Announcement under Regulation 30 (LODR)-Newspaper Publication (illustrative)",
+      "NEWS_DT": "2026-10-19T09:05:00",
+      "ATTACHMENTNAME": ""
+    }
+  ]
+}

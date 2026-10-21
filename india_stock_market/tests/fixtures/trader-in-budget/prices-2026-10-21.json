@@ -1,0 +1,6 @@
+{
+  "as_of": "2026-10-21T10:00:00Z",
+  "source": "yahoo",
+  "note": "Real Yahoo v8 chart regularMarketPrice (.NS) fetched 2026-10-21 about 16:55 IST, after the close",
+  "prices": {"RELIANCE": 1209.0, "HDFCBANK": 706.95, "TCS": 2529.0, "ITC": 262.0, "SBIN": 963.0}
+}
